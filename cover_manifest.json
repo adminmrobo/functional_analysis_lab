@@ -1,0 +1,291 @@
+{
+ "series_ko": "무한 차원 교실 — 함수해석학과 연산자",
+ "title_ko": "무한 차원 교실",
+ "site_title": "무한 차원 교실 · 함수해석학과 연산자 13장 + 실전 연습장",
+ "site_url": "https://adminmrobo.github.io/functional_analysis_lab/",
+ "updated": "2026-12-10",
+ "ontology": {
+  "pages": [
+   {
+    "path": "01_norm_banach.html",
+    "kg": true,
+    "export": true
+   }
+  ]
+ },
+ "languages": [
+  "ko"
+ ],
+ "items": [
+  {
+   "id": "cover_00",
+   "role": "cover",
+   "path": "index.html#top",
+   "status": "missing",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "sia",
+    "moa",
+    "asst",
+    "x1",
+    "x2",
+    "x3"
+   ],
+   "note": "대체 표지 표시 중. 고해상도 16비트 RPG 픽셀아트로 받을 예정 (docs/IMG_specs.md)",
+   "file": "img/cover/cover_00.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_01",
+   "role": "cover",
+   "path": "01_norm_banach.html#top",
+   "status": "missing",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "asst"
+   ],
+   "note": "대체 표지 표시 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_01.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_02",
+   "role": "cover",
+   "path": "02_inner_hilbert.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "sia"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_02.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_03",
+   "role": "cover",
+   "path": "03_functional_dual.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "moa"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_03.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_04",
+   "role": "cover",
+   "path": "04_bounded_operator.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_04.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_05",
+   "role": "cover",
+   "path": "05_unbounded_operator.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "x1"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_05.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_06",
+   "role": "cover",
+   "path": "06_four_pillars.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "moa"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_06.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_07",
+   "role": "cover",
+   "path": "07_weak_convergence.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "x2"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_07.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_08",
+   "role": "cover",
+   "path": "08_compact_operator.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "x3"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_08.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_09",
+   "role": "cover",
+   "path": "09_spectrum.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "sia"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_09.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_10",
+   "role": "cover",
+   "path": "10_sobolev_fem.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "x1"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_10.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_11",
+   "role": "cover",
+   "path": "11_variational.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "asst"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_11.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_12",
+   "role": "cover",
+   "path": "12_rkhs_operator.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "moa"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_12.webp",
+   "size": [
+    1600,
+    900
+   ]
+  },
+  {
+   "id": "cover_13",
+   "role": "cover",
+   "path": "13_quantum_grand_map.html#top",
+   "status": "planned",
+   "robot": "jupanbot-v2",
+   "characters": [
+    "doc",
+    "fly",
+    "jupanbot",
+    "sia"
+   ],
+   "note": "장 준비 중. 지시문 docs/IMG_specs.md",
+   "file": "img/cover/cover_13.webp",
+   "size": [
+    1600,
+    900
+   ]
+  }
+ ]
+}
