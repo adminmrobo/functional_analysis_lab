@@ -19,19 +19,19 @@
 |---|---|---|---|
 | cover_00 | index.html | 대기 | 박사, 초파리, 주판봇, 수강생 여섯 |
 | cover_01 | 01_norm_banach.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 조수 하루 |
-| cover_02 | 02_inner_hilbert.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 인턴 시아 |
-| cover_03 | 03_functional_dual.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 인턴 모아 |
-| cover_04 | 04_bounded_operator.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 주판봇 |
-| cover_05 | 05_unbounded_operator.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 미공개 X1 |
-| cover_06 | 06_four_pillars.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 인턴 모아 |
-| cover_07 | 07_weak_convergence.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 미공개 X2 |
-| cover_08 | 08_compact_operator.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 미공개 X3 |
-| cover_09 | 09_spectrum.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 인턴 시아 |
-| cover_10 | 10_sobolev_fem.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 미공개 X1 |
-| cover_11 | 11_variational.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 조수 하루 |
-| cover_12 | 12_rkhs_operator.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 인턴 모아 |
-| cover_13 | 13_quantum_grand_map.html | 대기 (장 준비 중) | 박사, 초파리, 주판봇, 인턴 시아 |
-| cover_practice | practice/index.html | 대기 (장 준비 중) | 네 공방 간판 앞의 박사와 수강생 6명 |
+| cover_02 | 02_inner_hilbert.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 인턴 시아 |
+| cover_03 | 03_functional_dual.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 인턴 모아 |
+| cover_04 | 04_bounded_operator.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 주판봇 |
+| cover_05 | 05_unbounded_operator.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 미공개 X1 |
+| cover_06 | 06_four_pillars.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 인턴 모아 |
+| cover_07 | 07_weak_convergence.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 미공개 X2 |
+| cover_08 | 08_compact_operator.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 미공개 X3 |
+| cover_09 | 09_spectrum.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 인턴 시아 |
+| cover_10 | 10_sobolev_fem.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 미공개 X1 |
+| cover_11 | 11_variational.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 조수 하루 |
+| cover_12 | 12_rkhs_operator.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 인턴 모아 |
+| cover_13 | 13_quantum_grand_map.html | 대기 (장 완성) | 박사, 초파리, 주판봇, 인턴 시아 |
+| cover_practice | practice/index.html | 대기 (장 완성) | 네 공방 간판 앞의 박사와 수강생 6명 |
 | 캐릭터 얼굴 | 모든 페이지 | 캐릭터 팩 재사용 (`assets/sprites.js`, 96px) | — |
 
 ## 3. 표지 지시문 (Genspark 등 이미지 생성 도구용)
@@ -171,6 +171,16 @@ Mood: friendly study session, no winner/loser expressions.
 16-bit SNES-era RPG pixel art drawn natively at 1920x1080 (at least 1600 px wide), small dense pixels with fine detail on faces, hands and props (reference: the ai_text_read_ability cover), bright white daytime lab classroom (#ffffff walls), soft pastel blueprint accents (navy, teal, amber), no text, no letters, no numbers, no formulas, no logos.
 Scene: 가운데에 빛나는 브라 켓 모양 장치(기호 없이 금빛 틀만)와 동심원 파동. 시아가 졸업 발표를 하고 수강생 모두 박수.
 Characters (keep fixed designs from reference sheets): Professor (teal square glasses, short ponytail with white streak, white lab coat), fruit-fly researcher (small, red compound eyes, white coat over black vest, black gloves), Jupanbot (abacus robot, v2 design), intern Sia (side-swept bangs, calm).
+Composition: characters and props on the LEFT 54% of the frame; keep the RIGHT 46% as calm empty white space for an HTML title overlay.
+Height ratio: professor 1.00, assistant Haru 0.90, Sia 0.88, Moa 0.84, Jupanbot 0.72, fruit-fly researcher 0.41. Secret students X1-X3 are black silhouettes with only eyes visible.
+Mood: friendly study session, no winner/loser expressions.
+```
+
+### cover_practice — 실전 연습장: 무한 차원 공방 시뮬레이터
+```
+16-bit SNES-era RPG pixel art drawn natively at 1920x1080 (at least 1600 px wide), small dense pixels with fine detail on faces, hands and props (reference: the ai_text_read_ability cover), bright white daytime lab classroom (#ffffff walls), soft pastel blueprint accents (navy, teal, amber), no text, no letters, no numbers, no formulas, no logos.
+Scene: 흰 벽 공방 거리에 간판(글자 없이 그림만) 네 개 — 온도계 그림(센서 공장), 다리 그림(다리 설계실), 하트와 별점 그림(추천 엔진), 빛나는 작은 구슬 그림(양자 실험실). 박사가 앞에서 안내하고 수강생 여섯이 각 공방 문 앞에 선 장면.
+Characters (keep fixed designs from reference sheets): Professor (teal square glasses, short ponytail with white streak, white lab coat), fruit-fly researcher (small, red compound eyes, white coat over black vest, black gloves), Jupanbot (abacus robot, v2 design), intern Sia (side-swept bangs, calm), intern Moa (white ribbon and check ribbon above ears, cheerful), assistant Haru (long pink hair in two buns with navy streak, jeans), secret student X1 (black silhouette, only eyes visible), secret student X2 (black silhouette, only eyes visible), secret student X3 (small black silhouette, only eyes visible).
 Composition: characters and props on the LEFT 54% of the frame; keep the RIGHT 46% as calm empty white space for an HTML title overlay.
 Height ratio: professor 1.00, assistant Haru 0.90, Sia 0.88, Moa 0.84, Jupanbot 0.72, fruit-fly researcher 0.41. Secret students X1-X3 are black silhouettes with only eyes visible.
 Mood: friendly study session, no winner/loser expressions.

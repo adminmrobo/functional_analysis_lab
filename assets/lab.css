@@ -105,7 +105,7 @@ section.level{padding:64px 0 24px;border-top:1px solid var(--rule)}
 .situ{font-size:17px}
 .twobox{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
 @media (max-width:860px){.twobox{grid-template-columns:1fr}}
-.whybox,.mathbox{border:1px solid var(--rule);border-radius:12px;padding:18px 20px;background:var(--panel)}
+.whybox,.mathbox{border:1px solid var(--rule);border-radius:12px;padding:18px 20px;background:var(--panel);min-width:0;overflow-wrap:anywhere}
 .whybox h3,.mathbox h3{margin-top:0;font-size:17px}
 .whybox h3{color:var(--gfp)}
 .mathbox{background:#fff;border-color:#efc6d8}
@@ -115,7 +115,7 @@ section.level{padding:64px 0 24px;border-top:1px solid var(--rule)}
 .sym{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
 .sym th,.sym td{border:1px solid var(--rule);padding:6px 8px;text-align:left;vertical-align:top}
 .sym th{background:var(--panel2)}
-.sym td:first-child{font-family:"STIX Two Math","Cambria Math",serif;white-space:nowrap;font-size:16px}
+.sym td:first-child{font-family:"STIX Two Math","Cambria Math",serif;overflow-wrap:anywhere;font-size:16px}
 .tryit{background:var(--amber-soft);border-radius:8px;padding:8px 12px;margin:8px 0}
 .tryit p{margin:.15em 0;font-variant-numeric:tabular-nums}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}

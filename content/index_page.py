@@ -89,7 +89,8 @@ def build(B, chs):
         else:
             cards.append('<a class="soon" aria-disabled="true"><span class="n">%02d · %s · 준비 중</span><b>%s</b><span>%s</span><span class="fmt">%s</span></a>' % (
                 r[0], esc(PARTS[r[5]]), esc(r[2]), esc(r[3]), esc(r[4])))
-    cards.append('<a class="soon" aria-disabled="true"><span class="n">마지막 장 · 준비 중</span><b>실전 연습장 — 무한 차원 공방 시뮬레이터</b><span>센서 공장, 다리 설계실, 추천 엔진, 양자 실험실을 운영해 보며 배운 것을 써 봐요.</span><span class="fmt">시뮬레이터</span></a>')
+    pr = os.path.exists(os.path.join(B.ROOT, 'content', 'practice_page.py'))
+    cards.append('<a %s><span class="n">마지막 장 · %s</span><b>실전 연습장 — 무한 차원 공방 시뮬레이터</b><span>센서 공장, 다리 설계실, 추천 엔진, 양자 실험실을 운영해 보며 배운 것을 써 봐요.</span><span class="fmt">시뮬레이터</span></a>' % (('href="practice/index.html"', '네 공방 · 미션 12개') if pr else ('class="soon" aria-disabled="true"', '준비 중')))
     o.append('<section class="level" id="toc"><div class="wrap"><h2>목차 — 13장 + 실전 연습장</h2><div class="toc">%s</div></div></section>' % ''.join(cards))
     rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>' % (esc(k), esc(v), ', '.join('%02d' % r[0] for r in PLAN if k in r[4])) for k, v in FORMAT_NOTE.items())
     o.append(f'''<section class="level" id="how"><div class="wrap"><h2>수업 방식 — 장마다 다른 수업</h2>

@@ -48,7 +48,7 @@ CHAPTERS = [('ch%02d' % p[0], p[1]) for p in PLAN]
 LEVEL = {1: 1, 2: 1, 3: 2, 4: 1, 5: 2, 6: 3, 7: 2, 8: 3, 9: 3, 10: 2, 11: 2, 12: 2, 13: 2}
 MINUTES = {1: 25, 2: 25, 3: 20, 4: 25, 5: 25, 6: 25, 7: 25, 8: 20, 9: 30, 10: 30, 11: 25, 12: 30, 13: 25}
 STAR_TXT = {1: '입문 ●○○', 2: '보통 ●●○', 3: '도전 ●●●'}
-DEEP = set()  # (장, 단계) — 접어 두는 심화 단계 (장을 쓰며 채움)
+DEEP = {(9, 3), (13, 3)}  # (장, 단계) — 접어 두는 심화 단계
 BASIC = [1, 2, 3, 4, 5, 7, 10, 11, 12, 13]
 
 # 이미 본 방 (ahnboat.xyz에 먼저 올라간 연구실 콘텐츠). recap은 하루의 3줄 정리.
@@ -142,4 +142,34 @@ REFS = {
     'rudin1991': {'type': 'book', 'title': 'Functional Analysis (2nd ed.)', 'author': [{'family': 'Rudin', 'given': 'Walter'}],
                   'year': 1991, 'publisher': 'McGraw-Hill', 'role': 'background', 'verified': dict(_V),
                   'short': 'Rudin (1991) Functional Analysis', 'use': '기본 정리 네 개, 바나흐 대수, 스펙트럼'},
+    'reed_simon1980': {'type': 'book', 'title': 'Methods of Modern Mathematical Physics I: Functional Analysis (Revised ed.)', 'author': [{'family': 'Reed', 'given': 'Michael'}, {'family': 'Simon', 'given': 'Barry'}],
+                       'year': 1980, 'publisher': 'Academic Press', 'role': 'background', 'verified': dict(_V),
+                       'short': 'Reed & Simon (1980) Methods of Modern Mathematical Physics I', 'use': '비유계 연산자, 스펙트럼 정리, 헬링거-퇴플리츠 정리, 양자역학의 수학'},
+    'evans2010': {'type': 'book', 'title': 'Partial Differential Equations (2nd ed.)', 'author': [{'family': 'Evans', 'given': 'Lawrence C.'}],
+                  'year': 2010, 'publisher': 'American Mathematical Society', 'role': 'background', 'verified': dict(_V),
+                  'short': 'Evans (2010) Partial Differential Equations', 'use': '약미분, 소볼레프 공간, 푸앵카레 부등식, 약해, 변분법의 직접법'},
+    'brenner_scott2008': {'type': 'book', 'title': 'The Mathematical Theory of Finite Element Methods (3rd ed.)', 'author': [{'family': 'Brenner', 'given': 'Susanne C.'}, {'family': 'Scott', 'given': 'L. Ridgway'}],
+                          'year': 2008, 'publisher': 'Springer', 'role': 'background', 'verified': dict(_V),
+                          'short': 'Brenner & Scott (2008) The Mathematical Theory of Finite Element Methods', 'use': '갤러킨 근사, 강성 행렬, 체아 보조정리와 오차 상한'},
+    'boyd2004': {'type': 'book', 'title': 'Convex Optimization', 'author': [{'family': 'Boyd', 'given': 'Stephen'}, {'family': 'Vandenberghe', 'given': 'Lieven'}],
+                 'year': 2004, 'publisher': 'Cambridge University Press', 'role': 'background', 'verified': dict(_V),
+                 'short': 'Boyd & Vandenberghe (2004) Convex Optimization', 'use': '하방미분, 쌍대 문제, 강쌍대성의 조건'},
+    'aronszajn1950': {'type': 'article-journal', 'title': 'Theory of Reproducing Kernels', 'author': [{'family': 'Aronszajn', 'given': 'N.'}],
+                      'year': 1950, 'container': 'Transactions of the American Mathematical Society', 'role': 'background', 'verified': dict(_V),
+                      'short': 'Aronszajn (1950) Theory of Reproducing Kernels', 'use': '재생 커널 힐베르트 공간(RKHS)의 정의와 커널-공간 대응'},
+    'scholkopf2002': {'type': 'book', 'title': 'Learning with Kernels', 'author': [{'family': 'Schölkopf', 'given': 'Bernhard'}, {'family': 'Smola', 'given': 'Alexander J.'}],
+                      'year': 2002, 'publisher': 'MIT Press', 'role': 'background', 'verified': dict(_V),
+                      'short': 'Schölkopf & Smola (2002) Learning with Kernels', 'use': '커널 트릭, SVM, 머서 정리의 머신러닝 쓰임'},
+    'li2021fno': {'type': 'paper-conference', 'title': 'Fourier Neural Operator for Parametric Partial Differential Equations', 'author': [{'family': 'Li', 'given': 'Zongyi'}, {'literal': 'et al.'}],
+                  'year': 2021, 'container': 'International Conference on Learning Representations (ICLR)', 'role': 'background', 'verified': dict(_V),
+                  'short': 'Li et al. (2021) Fourier Neural Operator (ICLR)', 'use': '푸리에 신경 연산자: 주파수 공간에서 적분 커널을 배우는 구조'},
+    'kovachki2023': {'type': 'article-journal', 'title': 'Neural Operator: Learning Maps Between Function Spaces', 'author': [{'family': 'Kovachki', 'given': 'Nikola'}, {'literal': 'et al.'}],
+                     'year': 2023, 'container': 'Journal of Machine Learning Research', 'role': 'background', 'verified': dict(_V),
+                     'short': 'Kovachki et al. (2023) Neural Operator (JMLR)', 'use': '신경 연산자의 정의와 이산화 불변성'},
+    'lee2025kano': {'type': 'paper-conference', 'title': 'KANO: Kolmogorov–Arnold Neural Operator', 'author': [{'family': 'Lee', 'given': 'Jin'}, {'family': 'Liu', 'given': 'Ziming'}, {'literal': 'et al.'}],
+                    'year': 2025, 'container': 'arXiv:2509.16825 (ICLR 2026 채택 표기)', 'url': 'https://arxiv.org/abs/2509.16825', 'role': 'background', 'verified': {'title': True, 'author': True, 'year': True},
+                    'short': 'Lee et al. (2025) KANO: Kolmogorov–Arnold Neural Operator, arXiv:2509.16825', 'use': 'KANO의 실제 주장(공간·주파수 이중 영역, 의사미분 기호, 기호적 해석) 확인'},
+    'hall2013': {'type': 'book', 'title': 'Quantum Theory for Mathematicians', 'author': [{'family': 'Hall', 'given': 'Brian C.'}],
+                 'year': 2013, 'publisher': 'Springer', 'role': 'background', 'verified': dict(_V),
+                 'short': 'Hall (2013) Quantum Theory for Mathematicians', 'use': '상태·관측량·측정 확률(보른 규칙), 동일 입자의 대칭'},
 }
