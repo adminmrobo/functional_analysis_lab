@@ -23,7 +23,7 @@ GROUPS = [
 ]
 GROUP_NOTE = '조 이름은 이 시리즈의 두 주인공 공간에서 왔어요. 바나흐 공간은 「길이를 재는 자」만 있는 공간, 힐베르트 공간은 자에 「각도기」까지 있는 공간입니다.'
 
-# 13장 계획: (장, 슬러그, 제목, 핵심 질문, 수업 형식, 부, 원자료 장표 번호)
+# 13장 계획: (장, 슬러그, 제목, 핵심 질문, 수업 형식, 부, 원자료 인포그래픽 번호)
 PLAN = [
     (1, '01_norm_banach', '길이를 재는 여러 자 — 노름과 바나흐 공간', '함수처럼 끝없이 많은 숫자로 된 것의 「길이」는 어떻게 재고, 왜 「구멍 없는 공간」이 필요할까?', '첫 강의 + 쪽지시험', 1, [2]),
     (2, '02_inner_hilbert', '각도까지 재는 공간 — 내적과 힐베르트 공간', '함수와 함수 사이의 「각도」와 「그림자」는 무슨 뜻일까?', '1:1 토론', 1, [3]),
@@ -129,10 +129,10 @@ BRIDGE = {
 
 _V = {'title': True, 'author': True, 'year': True, 'doi': False, 'pages': False}
 REFS = {
-    'src_slides': {'type': 'graphic', 'title': 'The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory (장표 20장)',
+    'src_slides': {'type': 'graphic', 'title': 'The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory (인포그래픽 20장)',
                    'author': [{'literal': '작성자 미상 (사용자 제공 자료)'}], 'year': 2026, 'role': 'primary',
                    'verified': {'title': True, 'author': False, 'year': False},
-                   'short': '원자료 장표 20장 (사용자 제공, 출처 확인 필요)', 'use': '각 장의 개념 목록과 그림 구성의 출발점'},
+                   'short': '원자료 인포그래픽 20장 (사용자 제공, 출처 확인 필요)', 'use': '각 장의 개념 목록과 그림 구성의 출발점'},
     'kreyszig1978': {'type': 'book', 'title': 'Introductory Functional Analysis with Applications', 'author': [{'family': 'Kreyszig', 'given': 'Erwin'}],
                      'year': 1978, 'publisher': 'Wiley', 'role': 'background', 'verified': dict(_V),
                      'short': 'Kreyszig (1978) Introductory Functional Analysis with Applications', 'use': '노름·바나흐·힐베르트 공간, 범함수, 연산자의 표준 정의 확인'},

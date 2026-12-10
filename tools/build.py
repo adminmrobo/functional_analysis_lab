@@ -328,14 +328,14 @@ def groups_html():
 
 
 def slide_html(ch):
-    """오늘의 장표 — 원자료 장표를 크게 펴 두고, 한국어로 읽는 순서를 붙인다."""
+    """오늘의 인포그래픽 — 원자료 인포그래픽을 크게 펴 두고, 한국어로 읽는 순서를 붙인다."""
     out = []
     for sl in ch.get('slides', []):
         reads = ''.join('<li><b>%s</b> — %s</li>' % (esc(a), rich(b)) for a, b in sl['read'])
         fixes = ''.join('<div class="fix">%s</div>' % rich(x) for x in sl.get('fix', []))
-        out.append('<figure class="slidefig" id="slide%02d"><div class="ihead"><span>오늘의 장표 · 원자료 %02d번 (영어)</span><b>%s</b></div>'
+        out.append('<figure class="slidefig" id="slide%02d"><div class="ihead"><span>오늘의 인포그래픽 · 원자료 %02d번 (영어)</span><b>%s</b></div>'
                    '<a href="img/source/src%02d.webp" target="_blank" rel="noopener"><img loading="lazy" src="img/source/src%02d.webp" width="1440" height="803" alt="%s"></a>'
-                   '<figcaption><b>장표 읽는 순서</b><ol>%s</ol>%s<p class="note">그림을 누르면 크게 열려요. 영어를 다 읽지 않아도 괜찮아요. 아래 단계에서 하나씩 풀어 갑니다.</p></figcaption></figure>' % (
+                   '<figcaption><b>인포그래픽 읽는 순서</b><ol>%s</ol>%s<p class="note">그림을 누르면 크게 열려요. 영어를 다 읽지 않아도 괜찮아요. 아래 단계에서 하나씩 풀어 갑니다.</p></figcaption></figure>' % (
                        sl['n'], sl['n'], esc(sl['title']), sl['n'], sl['n'], esc(sl['alt']), reads, fixes))
     return ''.join(out)
 
