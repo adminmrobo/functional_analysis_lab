@@ -171,7 +171,7 @@ The character illustrations come from the lab's character pack (adminmrobo/fruit
 这是为没有数学专业背景的读者准备的泛函分析研究室讲解系列。将信息图20张《The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory》分为13章，每章从ahnboat.xyz研究室已讲过的内容（坐标、距离、内积、核等）出发，逐步深入。原始信息图画面清晰，因此每章都放大展示，并附上用韩语阅读的顺序。
 
 - 讲师：博士 · 助教：果蝇研究员、算盘宝 · 学员：实习生西娅、实习生茉雅、助手小Haru、未公开 X1·X2·X3
-- 1조 「바나흐조」 시아·하루·X1 / 2조 「힐베르트조」 모아·X2·X3
+- 第 1 组「Banach 组」希雅·Haru·X1 / 第 2 组「Hilbert 组」茉雅·X2·X3
 
 **直接查看:** https://adminmrobo.github.io/functional_analysis_lab/index.zh.html （需开启 GitHub Pages）
 
@@ -249,21 +249,21 @@ The character illustrations come from the lab's character pack (adminmrobo/fruit
 
 # 無限次元教室 — 関数解析学と作用素
 
-This is a research-lab explainer series on functional analysis for people without a mathematics background. The 20-sheet infographic 'The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory' is divided into 13 chapters, and each chapter starts from what has already been covered in the ahnboat.xyz lab (coordinates, distance, inner products, kernels, and so on) and climbs one step at a time. The original infographics are visually friendly, so each chapter opens the original large and adds a reading order in Korean.
+数学を専攻していない方のための関数解析の研究室解説シリーズです。インフォグラフィック20枚「The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory」を13章に分け、各章を ahnboat.xyz の研究室で既に扱った内容（座標、距離、内積、カーネルなど）から出発して一段ずつ上がっていきます。原資料のインフォグラフィックは絵がわかりやすいので、章ごとに大きく開き、日本語で読む順番を添えました。
 
-- Teachers: the Professor · TAs: the Fruit Fly Researcher, Abbot the Abacus Bot · Students: Intern Shia, Intern Moa, Assistant Haru, the undisclosed X1·X2·X3
-- 1조 「바나흐조」 시아·하루·X1 / 2조 「힐베르트조」 모아·X2·X3
+- 先生：博士 · 助手：ショウジョウバエ研究員、アバボット · 受講生：インターンのアシャ、インターンのモア、助手のハル、未公開 X1・X2・X3
+- 1班「バナッハ班」アシャ・ハル・X1 / 2班「ヒルベルト班」モア・X2・X3
 
-**View now:** https://adminmrobo.github.io/functional_analysis_lab/index.ja.html (opens once GitHub Pages is enabled)
+**すぐ見る：** https://adminmrobo.github.io/functional_analysis_lab/（GitHub Pages を有効にすると開けます）
 
 ## Language
 
-This series can be viewed in the original Korean and six foreign-language editions.
+このシリーズは韓国語の原本と外国語版6つで読めます。
 
-- How to choose: pick from the 🌐 language selector at the top menu or the 🌐 banner at the bottom right. Your chosen language is remembered in the browser.
-- Auto switch: on your first visit to a Korean page, if your browser language is supported, it moves you to that language edition. Opening a translated URL keeps you there.
-- Add `?lang=en` (or similar) to the end of the URL to open directly in that language.
-- Language edition files follow the pattern `name.langcode.html`.
+- 選び方：画面最上部のメニューの 🌐 言語選択ボックス、または右下の 🌐 バナーから選びます。選んだ言語はブラウザに記憶されます。
+- 自動切り替え：韓国語のページに初めて入ると、ブラウザの言語が対応言語の場合、その言語版に移動します。翻訳版のアドレスから入った場合はそのまま開きます。
+- アドレスの末尾に `?lang=en` のように付けると、その言語ですぐ開きます。
+- 言語版のファイルは `名前.言語コード.html` の形式です。
 
 <!-- i18n:langtable -->
 | Language | File name | View now |
@@ -281,42 +281,42 @@ This series can be viewed in the original Korean and six foreign-language editio
 
 | 章 | Part | Title | Class format | Key question |
 |---|---|---|---|---|
-| 00 | — | [Orientation](index.ja.html) | Orientation | If you see one function as a single point, what new things become visible? |
-| 01 | Spaces | [Several Rulers for Length — Norms and Banach Spaces](01_norm_banach.ja.html) | First lecture + pop quiz | How do we measure the 'length' of something made of endlessly many numbers, like a function, and why do we need a 'space with no holes'? |
+| 00 | — | [Orientation](index.ja.html) | Orientation | 関数一つを「点一つ」と見なすと、何が新しく見えてくるか？ |
+| 01 | Spaces | [Several Rulers for Length — Norms and Banach Spaces](01_norm_banach.ja.html) | 第1講義 + 小テスト | 関数のように無限に多くの数からなるものの「長さ」はどう測り、なぜ「穴のない空間」が必要なのか？ |
 | 02 | Spaces | [A Space That Measures Angles Too — Inner Products and Hilbert Spaces](02_inner_hilbert.ja.html) | 1:1 debate | 関数と関数のあいだの「角度」と「影」は何を意味するのか？ |
 | 03 | Spaces | [A Machine That Reads a Space as a Single Number — Functionals and Duals](03_functional_dual.ja.html) | Group project | 空間の要素を受け取って点数を一つ出す機械は、なぜすべて「あるベクトルとの内積」になるのか？ |
-| 04 | Operators | [A Machine That Moves a Space — Bounded Operators](04_bounded_operator.ja.html) | Calculation battle | How do we measure "how much" a machine that takes functions and outputs functions stretches? |
-| 05 | Operators | [The Runaway Machine — Unbounded Operators](05_unbounded_operator.ja.html) | Pro/con debate | How do we tame a machine that can stretch endlessly, like differentiation? |
-| 06 | Operators | [The Four Pillars — Basic Theorems of Functional Analysis](06_four_pillars.ja.html) | Presentation class | What do the four theorems supporting infinite-dimensional spaces each guarantee? |
-| 07 | Operators | [Approaching Blurrily — Weak Convergence and Reflexivity](07_weak_convergence.ja.html) | Group discussion | Where do endlessly oscillating functions approach when seen 'on average'? |
+| 04 | Operators | [A Machine That Moves a Space — Bounded Operators](04_bounded_operator.ja.html) | Calculation battle | 関数を受け取って関数を返す機械が「どれだけ伸ばすか」はどう測るのか？ |
+| 05 | Operators | [The Runaway Machine — Unbounded Operators](05_unbounded_operator.ja.html) | 賛否討論 | 微分のように際限なく伸ばせる機械をどう手なずけるのか？ |
+| 06 | Operators | [The Four Pillars — Basic Theorems of Functional Analysis](06_four_pillars.ja.html) | Presentation class | 無限次元の空間を支える四つの定理は、それぞれ何を保証してくれるのか？ |
+| 07 | Operators | [Approaching Blurrily — Weak Convergence and Reflexivity](07_weak_convergence.ja.html) | Group discussion | 際限なく揺れる関数は「平均で見ると」どこへ近づくのか？ |
 | 08 | Operators | [Treating Infinity Like Finite — Compact and Integral Operators](08_compact_operator.ja.html) | Calculation battle | 無限次元の機械のうち、行列のようにおとなしいものはどれでしょうか？ |
-| 09 | Operators | [Eigenvalues in Infinite Dimensions — The Spectrum](09_spectrum.ja.html) | Presentation + Q&A | What happens when eigenvalues spread out into 'intervals' instead of staying as 'points'? |
+| 09 | Operators | [Eigenvalues in Infinite Dimensions — The Spectrum](09_spectrum.ja.html) | Presentation + Q&A | 固有値が「点」ではなく「区間」に広がるとどうなるのか？ |
 | 10 | Applications | [You Can Still Be Fine Without Differentiating — Sobolev, Weak Solutions, and FEM](10_sobolev_fem.ja.html) | Group project | とがった頂点のある関数も「微分」し、コンピュータで方程式を解くには？ |
-| 11 | Applications | [Finding the Minimum on a Function's Surface — Variational Methods and Convex Optimization](11_variational.ja.html) | Calculation battle | How do we find the smallest value by moving a "function" rather than a number? |
-| 12 | Applications | [Machine Learning Engine — RKHS and Neural Operators](12_rkhs_operator.ja.html) | Presentation class | Why can kernel tricks and neural operators handle "infinite dimensions" with finite computation? |
-| 13 | Applications | [The Grammar of the Universe — Quantum Mechanics and the Grand Map](13_quantum_grand_map.ja.html) | Pop quiz + graduation presentation | 量子力学の「状態」と「観測」は、なぜヒルベルト空間と作用素で書かれるのか？ |
-| Final chapter | — | [Practice Room — Infinite-Dimensional Workshop Simulator](practice/index.ja.html) | Simulator | Sensor factory · Bridge design studio · Recommendation engine · Quantum lab, 12 missions |
+| 11 | Applications | [Finding the Minimum on a Function's Surface — Variational Methods and Convex Optimization](11_variational.ja.html) | Calculation battle | 数ではなく「関数」を動かして最も小さい値を探すには？ |
+| 12 | Applications | [Machine Learning Engine — RKHS and Neural Operators](12_rkhs_operator.ja.html) | Presentation class | カーネルトリックとニューラル演算子は、なぜ「無限次元」を有限の計算で扱えるのか？ |
+| 13 | Applications | [The Grammar of the Universe — Quantum Mechanics and the Grand Map](13_quantum_grand_map.ja.html) | 小テスト + 卒業発表 | 量子力学の「状態」と「観測」は、なぜヒルベルト空間と作用素で書かれるのか？ |
+| Final chapter | — | [Practice Room — Infinite-Dimensional Workshop Simulator](practice/index.ja.html) | Simulator | センサー工場・橋の設計室・推薦エンジン・量子実験室、ミッション12個 |
 
-## The flow of one chapter
+## 一章の流れ
 
-1. Cover → key question → three lines for first-time visitors
-2. **Today's infographic** — open the original infographic large and attach the 'how to read the infographic' order and the corrected points
-3. **Revisit rooms you've already seen** — the Haru summary of ahnboat.xyz lab content in three lines
-4. Characters · today's class · why we learn it · the big picture
-5. 2–3 steps: the Professor's situation question → why this method / Haru's formula question → picture experiment → solution → quiz
-6. AI judgment corner · TA showdown (judged by calculation) · summary · knowledge index · ontology·bibliographic package
+1. 表紙 → 中心の問い → 初めての方へ3行
+2. **今日のインフォグラフィック** — 原資料のインフォグラフィックを大きく開き、「インフォグラフィックの読み方」と直した箇所を添付
+3. **すでに見た部屋を振り返る** — ahnboat.xyz 研究室のコンテンツをハルが3行にまとめる
+4. 登場人物 · 今日の授業 · なぜ学ぶのか · 大きな全体像
+5. 段階2〜3つ：博士の状況質問 → なぜこの方法か / ハルの数式の質問 → 図の実験 → 解説 → クイズ
+6. AI 判断コーナー · 助手の対決（計算で判定） · まとめ · 知識索引 · オントロジー・書誌パッケージ
 
 ## Structure
 
-- `index.html`, `NN_*.html` — pages (no external libraries, only fonts are requested externally, no browser storage used)
-- `assets/` — shared styles (`lab.css`), characters·glossary·quizzes·showdowns (`lab.js`), picture experiments (`widgets.js` ← `assets/src/w*.js`), character art (`sprites.js`), knowledge index·package (`js/kgx.js`)
-- `content/` — per-chapter content data (`chNN.py`), shared series data (`common.py`: 13-chapter plan, rooms already seen, sources)
+- `index.html`、`NN_*.html` — ページ（外部ライブラリなし、フォントのみ外部から読み込み、ブラウザ保存領域は使用しない）
+- `assets/` — 共通スタイル（`lab.css`）、キャラクター・用語・クイズ・対決（`lab.js`）、図の実験（`widgets.js` ← `assets/src/w*.js`）、キャラクター画像（`sprites.js`）、知識索引・パッケージ（`js/kgx.js`）
+- `content/` — 章ごとの内容データ（`chNN.py`）、シリーズ共通データ（`common.py`: 13章の計画、すでに見た部屋、出典）
 - `tools/build.py` — 조립 스크립트: `python3 tools/build.py --sprites <캐릭터 팩 폴더>` (캐릭터 팩: adminmrobo/ahnboat_lab_explainer `packs/character/character_pack`)
-- `img/source/` — 20 original infographic sheets (provided by the user), `img/cover/` — covers (the placeholder cover switches automatically once one is supplied)
-- `docs/IMG_specs.md` — cover art brief (high-resolution 16-bit RPG pixel art, white background), `docs/WORK_NOTES.md` — chapter layout·fact cards·verification notes
-- `cover_manifest.json` — connecting file for the cover and ontology status dashboard
+- `img/source/` — 原資料のインフォグラフィック20枚（ユーザー提供）、`img/cover/` — 表紙（受け取ると代替表紙が自動的に差し替わります）
+- `docs/IMG_specs.md` — 表紙画像の指示文（高解像度16ビットRPGドット絵、白背景）、`docs/WORK_NOTES.md` — 章の配置・事実カード・検算の記録
+- `cover_manifest.json` — 表紙・オントロジーの進捗表への接続ファイル
 
-## Places that differ from the original
+## 原資料と異なる箇所
 
 元の図解で定義が抜けていたり誤っていた箇所は、ページの「直す」ボックスで示し、`docs/WORK_NOTES.md` の事実カードにまとめました（20か所ほど）。例：02番の図解のノルムの性質リスト、06番の図解の sin(nx) の二階微分の計算、08番の図解のバナッハ＝アラオグル定理の名前、17番の図解の「常に無限次元」、18番の図解の KANO の説明（原論文 arXiv:2509.16825 と照合）。
 
@@ -333,7 +333,7 @@ This series can be viewed in the original Korean and six foreign-language editio
 Matematikani asosiy kasb qilmagan kishilar uchun funksional tahlil boʻyicha tadqiqot xonasi sharhi. 20 varaqli infografika «The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory» 13 bobga boʻlingan va har bob ahnboat.xyz tadqiqot xonasida allaqachon koʻrilgan mazmundan (koordinatalar, masofa, ichki koʻpaytma, yadro va h.k.) boshlanib bir pogʻonadan yuqoriga koʻtariladi. Asl infografika rasmlari qulay, shuning uchun har bob uchun kattalashtirilgan varaq va oʻzbekcha oʻqish tartibi qoʻshilgan.
 
 - Oʻqituvchi: Doktor · Yordamchilar: Meva pashshasi tadqiqotchisi, AbaBot · Talabalar: stajyor Sia, stajyor Moa, yordamchi Haru, maxfiy X1·X2·X3
-- 1조 「바나흐조」 시아·하루·X1 / 2조 「힐베르트조」 모아·X2·X3
+- 1-jamoa «Banax jamoasi» Sia, Haru, X1 / 2-jamoa «Hilbert jamoasi» Moa, X2, X3
 
 **Bevosita ochish:** https://adminmrobo.github.io/functional_analysis_lab/index.uz.html (GitHub Pages yoqilganda ochiladi)
 
@@ -414,7 +414,7 @@ Qahramon rasmlari laboratoriyaning qahramon to'plamidan (adminmrobo/fruitfly-lab
 Серия научных объяснений по функциональному анализу для тех, кто не учился на математика. 20 инфографик «The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory» разделены на 13 глав, и в каждой мы начинаем с того, что уже разбирали в лаборатории ahnboat.xyz (координаты, расстояния, скалярное произведение, ядра и т. д.), и поднимаемся на шаг выше. Исходные инфографики наглядные, поэтому в каждой главе мы раскрываем их крупно и даём порядок чтения на русском.
 
 - Преподаватель: доктор · Ассистенты: исследователь-дрозофила, АбаБот · Студенты: стажёрка Сия, стажёрка Моа, ассистентка Хару, секрет X1·X2·X3
-- 1조 「바나흐조」 시아·하루·X1 / 2조 「힐베르트조」 모아·X2·X3
+- Группа 1 «Банахо» Сия·Хару·X1 / Группа 2 «Гильберт» Моа·X2·X3
 
 **Открыть сразу:** https://adminmrobo.github.io/functional_analysis_lab/index.ru.html (нужно включить GitHub Pages)
 
@@ -495,7 +495,7 @@ Qahramon rasmlari laboratoriyaning qahramon to'plamidan (adminmrobo/fruitfly-lab
 Loạt giải thích về giải tích hàm dành cho người không chuyên toán. Chúng tôi chia infographic 20 trang "The Blueprint of Infinite Dimensions: Applied Functional Analysis & Operator Theory" thành 13 chương, mỗi chương bắt đầu từ những nội dung đã được phòng thí nghiệm ahnboat.xyz xử lý (tọa độ, khoảng cách, tích trong, nhân…) rồi đi lên từng bước. Infographic gốc vẽ rất trực quan nên mỗi chương đều mở to và kèm thứ tự đọc bằng tiếng Việt.
 
 - Giáo viên: Tiến sĩ · Trợ giảng: Nhà nghiên cứu Ruồi giấm, AbaBot · Học viên: Thực tập sinh Sia, Thực tập sinh Moa, trợ lý Haru, Bí mật X1·X2·X3
-- 1조 「바나흐조」 시아·하루·X1 / 2조 「힐베르트조」 모아·X2·X3
+- Nhóm 1 «Banach»: Sia, Haru, X1 / Nhóm 2 «Hilbert»: Moa, X2, X3
 
 **Xem ngay:** https://adminmrobo.github.io/functional_analysis_lab/index.vi.html (cần bật GitHub Pages để mở)
 
@@ -530,8 +530,8 @@ Loạt bài này có bản tiếng Hàn gốc và 6 bản ngoại ngữ.
 | 03 | Không gian | [Cỗ máy đọc không gian thành một con số — phiếm hàm và đối ngẫu](03_functional_dual.vi.html) | Bài tập nhóm | Vì sao máy nhận một phần tử của không gian và cho ra một điểm số đều là "tích vô hướng với một vector nào đó"? |
 | 04 | Toán tử | [Cỗ máy di chuyển không gian — toán tử bị chặn](04_bounded_operator.vi.html) | Đấu tính toán | Khi một máy nhận hàm và cho ra hàm, làm sao đo nó "giãn ra bao nhiêu"? |
 | 05 | Toán tử | [Cỗ máy phát điên — toán tử không bị chặn](05_unbounded_operator.vi.html) | Tranh luận thuận–nghịch | Cỗ máy có thể kéo giãn vô hạn như đạo hàm thì làm sao thuần hóa? |
-| 06 | Toán tử | [Bốn trụ cột — các định lý nền tảng của giải tích hàm](06_four_pillars.vi.html) | Thuyết trình | What do the four theorems that support infinite-dimensional spaces each guarantee? |
-| 07 | Toán tử | [Tiến lại gần trong mờ — hội tụ yếu và tính phản xạ](07_weak_convergence.vi.html) | Tranh luận nhóm | Where do endlessly oscillating functions approach when viewed "on average"? |
+| 06 | Toán tử | [Bốn trụ cột — các định lý nền tảng của giải tích hàm](06_four_pillars.vi.html) | Thuyết trình | Bốn định lý nâng đỡ không gian vô hạn chiều, mỗi định lý đảm bảo điều gì? |
+| 07 | Toán tử | [Tiến lại gần trong mờ — hội tụ yếu và tính phản xạ](07_weak_convergence.vi.html) | Tranh luận nhóm | Hàm rung mãi không ngừng nếu "nhìn theo trung bình" sẽ tiến về đâu? |
 | 08 | Toán tử | [Hữu hạn hóa vô hạn — toán tử compact và tích phân](08_compact_operator.vi.html) | Đấu tính toán | Trong số các cỗ máy vô hạn chiều, cái nào hiền lành như ma trận? |
 | 09 | Toán tử | [Trị riêng trong không gian vô hạn chiều — phổ](09_spectrum.vi.html) | Thuyết trình + hỏi đáp | Nếu trị riêng lan ra thành "khoảng" thay vì "điểm" thì chuyện gì xảy ra? |
 | 10 | Ứng dụng | [Không đạo hàm được cũng không sao — Sobolev, yếu và FEM](10_sobolev_fem.vi.html) | Bài tập nhóm | Làm sao lấy đạo hàm của hàm có góc nhọn, và giải phương trình bằng máy tính thế nào? |
